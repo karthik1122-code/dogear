@@ -29,7 +29,7 @@ export async function seedUserStarterData(userId, userName) {
           // Real-looking meeting notes, so a new visitor can try "Create tasks from page" and "Ask your workspace" at once.
           title: "Weekly sync: beta launch",
           icon: "🗓️",
-          cover: "linear-gradient(#ffdf3d,#ffdf3d)",
+          cover: "linear-gradient(#cfd9ba,#cfd9ba)",
           status: "In Review",
           priority: "High",
           tags: ["Meeting"],

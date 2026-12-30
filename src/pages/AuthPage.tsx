@@ -125,10 +125,10 @@ export function AuthPage({ initialMode = 'login', onLoginSuccess, onBackToLandin
         </motion.div>
       </div>
 
-      <aside className="relative hidden place-items-center overflow-hidden bg-[#ffdf3d] text-[#161613] lg:grid" aria-hidden>
+      <aside className="relative hidden place-items-center overflow-hidden bg-[url(/scene/land.webp)] bg-cover bg-[62%_0] text-[#12211d] lg:grid" aria-hidden>
         <div className="authart w-full p-12">
-          <p className="font-display text-[clamp(50px,5.4vw,112px)] font-medium leading-[0.96] tracking-[-0.045em]">Fold the lines that matter. Come back when they’re done.</p>
-          <div className="mt-14 max-w-[clamp(400px,34vw,660px)] rotate-[-2deg]"><FoldedNote /></div>
+          <p className="font-display max-w-[11em] text-[clamp(34px,3.6vw,72px)] font-medium leading-[1.04] tracking-[-0.035em]">Fold the lines that matter. Come back when they’re done.</p>
+          <div className="mt-12 max-w-[clamp(380px,30vw,600px)]"><FoldedNote /></div>
         </div>
       </aside>
     </div>
