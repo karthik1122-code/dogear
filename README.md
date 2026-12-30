@@ -4,7 +4,7 @@
 
 **Notes that get done.** Fold a line in your notes and it becomes a task, with the person and the date already on it. Ask a question and see the line where you decided it.
 
-[Live demo](https://cognispace-sigma.vercel.app) · [API health](https://cognispace-h5c9.onrender.com/health)
+[Live demo](https://dogear-karthik.vercel.app) · [API health](https://cognispace-h5c9.onrender.com/health)
 
 </div>
 
