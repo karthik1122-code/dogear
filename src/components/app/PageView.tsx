@@ -8,7 +8,7 @@ import { plainText, timeAgo, type Doc } from '../../lib/types';
 
 const EMOJI = ['📝', '🚀', '🧠', '📋', '💡', '⚡', '📊', '🛠️', '🎯', '🔒', '🎨', '🌟', '📚', '🔮', '✨', '🧪', '🗺️', '📅', '🔥', '🌱', '🏁', '💬', '📌', '🧩'];
 const COVERS = [
-  'linear-gradient(#ffdf3d,#ffdf3d)',
+  'linear-gradient(#cfd9ba,#cfd9ba)',
   'linear-gradient(#cfe3ff,#cfe3ff)',
   'linear-gradient(#ffd0dc,#ffd0dc)',
   'linear-gradient(#cdeed3,#cdeed3)',
